@@ -1,0 +1,22 @@
+{
+  "name": "CLASE-SKILLS-OPENCODE",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"pnpm -C back start:dev\" \"pnpm -C front dev\"",
+    "dev:back": "pnpm -C back start:dev",
+    "dev:front": "pnpm -C front dev",
+    "build": "pnpm -r run build",
+    "build:back": "pnpm -C back build",
+    "build:front": "pnpm -C front build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.7.0"
+}

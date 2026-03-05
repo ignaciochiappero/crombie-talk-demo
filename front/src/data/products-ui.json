@@ -1,0 +1,58 @@
+[
+  {
+    "name": "QA Retry - Producto 1",
+    "precio": 1200
+  },
+  {
+    "name": "QA Retry - Producto 2",
+    "precio": 1400
+  },
+  {
+    "name": "QA Retry - Producto 3",
+    "precio": 1600
+  },
+  {
+    "name": "QA Retry - Producto 4",
+    "precio": 1800
+  },
+  {
+    "name": "QA Retry - Producto 5",
+    "precio": 2000
+  },
+  {
+    "name": "QA Retry - Producto 6",
+    "precio": 2200
+  },
+  {
+    "name": "QA Retry - Producto 7",
+    "precio": 2400
+  },
+  {
+    "name": "QA Retry - Producto 8",
+    "precio": 2600
+  },
+  {
+    "name": "QA Retry - Producto 9",
+    "precio": 2800
+  },
+  {
+    "name": "QA Retry - Producto 10",
+    "precio": 3000
+  },
+  {
+    "name": "QA Extra - Leche Descremada",
+    "precio": 2050
+  },
+  {
+    "name": "QA Extra - Manteca sin Sal",
+    "precio": 5800
+  },
+  {
+    "name": "QA Extra - Huevos Docena",
+    "precio": 4600
+  },
+  {
+    "name": "QA Extra - Yogur Frutilla",
+    "precio": 2350
+  }
+]

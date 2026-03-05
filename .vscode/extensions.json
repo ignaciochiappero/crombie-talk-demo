@@ -1,0 +1,42 @@
+{
+  "recommendations": [
+    // ── AI ──────────────────────────────────────────────────────────────────
+    "GitHub.copilot",
+    "GitHub.copilot-chat",
+
+    // ── TypeScript / JS ─────────────────────────────────────────────────────
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "ms-vscode.vscode-typescript-next",
+
+    // ── NestJS ──────────────────────────────────────────────────────────────
+    "firsttris.vscode-jest-runner",
+    "ms-azuretools.vscode-docker",
+
+    // ── React ────────────────────────────────────────────────────────────────
+    "dsznajder.es7-react-js-snippets",
+    "bradlc.vscode-tailwindcss",
+
+    // ── Testing ─────────────────────────────────────────────────────────────
+    "Orta.vscode-jest",
+    "ms-playwright.playwright",
+
+    // ── Git ──────────────────────────────────────────────────────────────────
+    "eamodio.gitlens",
+    "mhutchie.git-graph",
+
+    // ── Code Quality ─────────────────────────────────────────────────────────
+    "streetsidesoftware.code-spell-checker",
+    "usernamehw.errorlens",
+    "christian-kohler.path-intellisense",
+
+    // ── REST / API ────────────────────────────────────────────────────────────
+    "humao.rest-client",
+    "42Crunch.vscode-openapi",
+
+    // ── Productivity ─────────────────────────────────────────────────────────
+    "EditorConfig.EditorConfig",
+    "mikestead.dotenv",
+    "pkief.material-icon-theme"
+  ]
+}
